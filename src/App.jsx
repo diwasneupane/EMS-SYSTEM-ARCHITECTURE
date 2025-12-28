@@ -1,14 +1,14 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import {
-  FaDatabase, FaShieldAlt, FaUserShield, FaChalkboardTeacher,
-  FaGraduationCap, FaCogs, FaProjectDiagram, FaLayerGroup,
-  FaArrowRight, FaCode, FaServer, FaCheckCircle,
-  FaFileAlt, FaKey, FaChartLine, FaDoorOpen, FaUserPlus,
-  FaLink, FaCloudUploadAlt, FaCertificate, FaNetworkWired,
-  FaMobileAlt, FaInfinity, FaHdd, FaLock, FaExclamationTriangle,
-  FaCogs as FaSystemCogs, FaSearchPlus, FaDesktop, FaSyncAlt,
-  FaArrowDown, FaBell, FaEnvelope, FaCheck, FaUserCheck,
-  FaClipboardCheck, FaTimes, FaCheckDouble
+  FaDatabase, FaUserShield, FaChalkboardTeacher,
+  FaGraduationCap, FaCogs, FaProjectDiagram,
+  FaArrowRight, FaServer, FaCheckCircle,
+  FaFileAlt, FaKey, FaChartLine, FaUserPlus,
+  FaLink, FaCloudUploadAlt,
+  FaMobileAlt,
+  FaSearchPlus, FaDesktop,
+  FaArrowDown, FaBell, FaUserCheck,
+  FaClipboardCheck, FaCheckDouble
 } from 'react-icons/fa';
 
 const App = () => {
